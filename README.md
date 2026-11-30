@@ -82,6 +82,7 @@ I have not checked these projects and I don't necessarily recommend them. Use th
 - [axum-helmet](https://github.com/danielkov/rust-helmet): A security middleware library for popular Rust web frameworks, with first-class `axum` support. (Add on 2026.04.27)
 - [Feature Flag Service](https://github.com/webrowse/feature-flag-service-backend/): A production-ready feature flag management service built with Rust, Axum, and PostgreSQL. (Addedon 2026.04.27)
 - [seamjs](https://github.com/canmi21/seam): Compile-time rendering framework where UI Stack (e.g. React...) pages are pre-rendered at build time and Axum serves them via Rust-native HTML slot injection (~1ms/page), with typed RPC procedures codegen'd from a shared manifest. (Added on 2026.04.27)
+- [axum-frontend](https://github.com/endoze/axum-frontend): Serve a Vite frontend from axum. Embed the built SPA in the binary, serve it from a directory, or spawn and reverse-proxy the dev server.
 
 ## 🖼️ Projects with live deployed service
 
