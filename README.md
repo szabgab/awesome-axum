@@ -112,6 +112,7 @@ Probably the best way to learn how to use axum is by looking at projects that ar
 - [xidl](https://github.com/xidl/xidl): Using axum just like tonic, declare IDL, then generate server, client and OpenAPI. (axum 0.8; added on 2026.04.27)
 - [KeyCompute](https://github.com/aiqubits/keycompute): KeyCompute is a high-performance, scalable, and ready-to-use AI computing power service platform. (axum 0.8; added on 2026.04.27)
 - [remotehiro](https://www.remotehiro.com/) is a job board with performance, accessibility, and focus in mind.  [GitHub](https://github.com/tacohirosystems/remotehiro) (axum 0.8; added on 2026.05.02)
+- [NeoForum](https://getneotiler.com/social) ([GitHub](https://github.com/karacocukk/neoforum)): Single-binary self-hosted classic forum engine built with axum, Askama SSR, SQLite FTS5, and HTMX. (axum 0.8; added on 2026.12.13)
 
 ## 🖼️ Project showcase (old)
 
