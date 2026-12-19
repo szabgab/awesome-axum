@@ -112,6 +112,7 @@ Probably the best way to learn how to use axum is by looking at projects that ar
 - [xidl](https://github.com/xidl/xidl): Using axum just like tonic, declare IDL, then generate server, client and OpenAPI. (axum 0.8; added on 2026.04.27)
 - [KeyCompute](https://github.com/aiqubits/keycompute): KeyCompute is a high-performance, scalable, and ready-to-use AI computing power service platform. (axum 0.8; added on 2026.04.27)
 - [remotehiro](https://www.remotehiro.com/) is a job board with performance, accessibility, and focus in mind.  [GitHub](https://github.com/tacohirosystems/remotehiro) (axum 0.8; added on 2026.05.02)
+- [RustyWP](https://github.com/rustywp/rustywp): WordPress-familiar CMS in a single Rust binary, with sandboxed WASM plugins and a WordPress backup converter. (axum 0.8)
 
 ## 🖼️ Project showcase (old)
 
@@ -164,5 +165,4 @@ Probably the best way to learn how to use axum is by looking at projects that ar
 - 2025.06.03 - [Build REST APIs with the Rust Axum Web Framework](https://www.youtube.com/watch?v=7RlVM0D4CEA) by Trevor Sullivan (1 hour 39 min)
 - 2025.10.16 - [Creating an Axum Web Server in Rust is easy!](https://www.youtube.com/watch?v=FDWKlJmHv6k) by Flo Woelki (21 min)
 - 2026.04.28 - [axum 0.8.x](https://academy.code-maven.com/c/rust-axum-v0.8-2026) by Gabor Szabo (registration required; axum 0.8; 6 hours 53 min)
-
 
