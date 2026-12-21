@@ -25,6 +25,7 @@ I have not checked these projects and I don't necessarily recommend them. Use th
 - [axum-flash](https://crates.io/crates/axum-flash): One-time notifications (aka flash messages) for axum.
 - [axum-msgpack](https://crates.io/crates/axum-msgpack): MessagePack Extractors for axum.
 - [axum-sqlx-tx](https://crates.io/crates/axum-sqlx-tx): Request-bound [SQLx](https://crates.io/crates/sqlx) transactions with automatic commit/rollback based on response.
+- [sqlx-admin](https://crates.io/crates/sqlx-admin): Drop-in admin UI for axum + SQLx (PostgreSQL) - live schema introspection, CRUD forms, CSRF, masking and a transactional audit trail.
 - [aliri_axum](https://crates.io/crates/aliri_axum) and [aliri_tower](https://crates.io/crates/aliri_tower): JWT validation middleware and OAuth2 scopes enforcing extractors.
 - [ezsockets](https://github.com/gbaranski/ezsockets): Easy to use WebSocket library that integrates with axum.
 - [axum_session](https://github.com/AscendingCreations/AxumSessions): Database persistent sessions like pythons flask_sessionstore for axum.
