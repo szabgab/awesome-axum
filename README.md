@@ -154,6 +154,7 @@ Probably the best way to learn how to use axum is by looking at projects that ar
 - [API Development with Rust](https://rust-api.dev/docs/front-matter/preface/): REST APIs based on axum
 - [axum-rest-api-postgres-redis-jwt-docker](https://sheroz.com/pages/blog/rust-axum-rest-api-postgres-redis-jwt-docker.html): Getting started with REST API Web Services in Rust using Axum, PostgreSQL, Redis, and JWT
 - [Building a SaaS with Rust & Next.js](https://joshmo.bearblog.dev/lets-build-a-saas-with-rust/) A tutorial for combining Next.js with Rust via axum to make a SaaS.
+- [Add a private bucket to an Axum API](https://encore.dev/docs/guides/axum-object-storage) - Store receipts with Encore's Rust SDK and test how conditional uploads prevent overwrites.
 
 ## 📺 Videos
 
